@@ -2,9 +2,14 @@
 
 <img src="https://github.com/NebulaStack-prog/The-One/raw/main/TO.jpg" width="200" height="230">
 
-* **ID:** NS-021
-  
-* **Status:** Product
+| Project Information | Details |
+|---|---|
+| Project ID | NS-021 |
+| Direction | Games |
+| Development Phase | Phase II |
+| Version | v1.0.0 |
+| Platform | Windows / Python |
+| Status | Product |
 
 > **Survive the dark. Code your way out.** A psychological horror visual novel where your only weapon is Python.
 
